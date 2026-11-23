@@ -40,9 +40,16 @@ a {
 }
 
 .page-shell {
-  width: min(100% - 64px, 1440px);
+  width: min(100% - 112px, 1320px);
   margin-inline: auto;
   padding-top: 20px;
+}
+
+/* Shared page width keeps the footer away from the viewport edges. */
+.footer-main,
+.footer-bottom {
+  width: min(calc(100% - 112px), 1320px);
+  margin-inline: auto;
 }
 
 /* Footer columns */
@@ -73,7 +80,7 @@ a {
 .brand__wordmark {
   color: #7f8a78;
   font-family: Vazirmatn, Georgia, 'Times New Roman', serif;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: .18em;
   direction: ltr;
@@ -99,7 +106,7 @@ a {
   max-width: 330px;
   margin: 14px 0 0;
   color: #848a80;
-  font-size: 10px;
+  font-size: 11px;
   line-height: 2.5;
   text-align: right;
 }
@@ -107,7 +114,7 @@ a {
 .footer-column h2 {
   margin: 4px 0 18px;
   color: #29342b;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
 }
 
@@ -122,7 +129,7 @@ a {
 .footer-column a {
   display: inline-block;
   color: #858b82;
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.8;
   transition: color .2s ease, transform .2s ease;
 }
@@ -145,7 +152,7 @@ a {
 .footer-bottom p {
   margin: 0;
   color: #a0a59d;
-  font-size: 9px;
+  font-size: 10px;
   line-height: 1.8;
 }
 
@@ -171,7 +178,12 @@ a {
 /* Tablet */
 @media (max-width: 900px) {
   .page-shell {
-    width: min(100% - 40px, 720px);
+    width: min(calc(100% - 72px), 720px);
+  }
+
+  .footer-main,
+  .footer-bottom {
+    width: min(calc(100% - 72px), 720px);
   }
 
   .newsletter {
@@ -205,7 +217,7 @@ a {
 /* Mobile */
 @media (max-width: 560px) {
   .page-shell {
-    width: calc(100% - 28px);
+    width: calc(100% - 40px);
     padding-top: 14px;
   }
 
@@ -220,12 +232,12 @@ a {
   }
 
   .newsletter h1 {
-    font-size: 19px;
+    font-size: 20px;
     line-height: 1.8;
   }
 
   .newsletter__description {
-    font-size: 10px;
+    font-size: 11px;
     line-height: 2.1;
   }
 
@@ -248,6 +260,11 @@ a {
     padding-top: 43px;
   }
 
+  .footer-main,
+  .footer-bottom {
+    width: calc(100% - 40px);
+  }
+
   .footer-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 34px 20px;
@@ -266,7 +283,7 @@ a {
 
   .footer-column h2 {
     margin-bottom: 14px;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .footer-column ul {
@@ -274,7 +291,7 @@ a {
   }
 
   .footer-column a {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .footer-bottom {
