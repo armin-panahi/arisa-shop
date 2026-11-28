@@ -1,7 +1,11 @@
 /* ========== Font (Vazirmatn) ========== */
 @font-face {
   font-family: "Vazirmatn";
+<<<<<<< HEAD
+  src: url("public/fonts/Vazirmatn-Variable.woff2") format("woff2");
+=======
   src: url("/public/fonts/Vazirmatn-Variable.woff2") format("woff2");
+>>>>>>> 0f1d7fda55250bab78339cdc7724940b781a641c
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
