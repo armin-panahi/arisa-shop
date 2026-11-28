@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="/src/styles/container.css" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="./src/styles/header-navigation.css" />
+    <link rel="stylesheet" href="./src/styles/header-hero.css" />
   </head>
   <body>
     <header class="site-header">
@@ -189,7 +190,41 @@
           </nav>
         </details>
       </div>
-    </header>
 
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__panel">
+          <div class="hero__copy">
+            <span class="hero__eyebrow">
+              <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+              دنیای لوازم خانه
+            </span>
+
+            <h1 class="hero__title" id="hero-title">
+              خانه‌ای زیبا،
+              <span>با انتخابی هوشمند</span>
+            </h1>
+
+            <p class="hero__description">
+              از لوازم کاربردی آشپزخانه تا وسایل برقی و دکوراتیو؛ هر آنچه برای
+              آسایش و زیبایی خانه‌ات نیاز داری، یک‌جا پیدا کن.
+            </p>
+
+            <a class="hero__button" href="#products">
+              <span>مشاهده محصولات</span>
+              <span class="hero__button-arrow" aria-hidden="true">←</span>
+            </a>
+          </div>
+
+          <img
+            class="hero__scene"
+            src="/public/images/hero-img.webp"
+            alt="چیدمان گرم و مینیمال خانه با صندلی راحتی، میز چوبی، چراغ و گلدان"
+            fetchpriority="high"
+          />
+
+          <span class="hero__glow" aria-hidden="true"></span>
+        </div>
+      </section>
+    </header>
   </body>
 </html>
